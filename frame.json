@@ -1,0 +1,6 @@
+{
+  "rev": 1,
+  "app": { "versionCode": 3, "versionName": "0.2.0", "url": "", "sha256": "" },
+  "settings": { "seconds": 12, "syncSeconds": 600 },
+  "items": []
+}
