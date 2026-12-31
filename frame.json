@@ -1,6 +1,6 @@
 {
-  "rev": 1,
-  "app": { "versionCode": 3, "versionName": "0.2.0", "url": "", "sha256": "" },
+  "rev": 2,
+  "app": { "versionCode": 4, "versionName": "0.2.1", "url": "https://raw.githubusercontent.com/camsia/photoframe/main/PhotoFrame-0.2.1.apk", "sha256": "36096c462eb9ebaa64dc80f2932e198cf280e502f9597bfb12175ff9f2d70be6" },
   "settings": { "seconds": 12, "syncSeconds": 600 },
   "items": []
 }
