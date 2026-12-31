@@ -1,5 +1,5 @@
 {
-  "rev": 6,
+  "rev": 7,
   "app": {
     "versionCode": 5,
     "versionName": "0.3.0",
@@ -32,18 +32,6 @@
       "sha256": "746b3c70402d14e88e3bf245704115a15fd60bfeb9eb532c4f27d089b901243c"
     },
     {
-      "id": "murasaki-04",
-      "url": "https://raw.githubusercontent.com/camsia/photoframe/main/fuukei/murasaki-04.jpg",
-      "type": "photo",
-      "sha256": "f7efa73da29a45e1c5015e25ad35a1f22099743ce29e4060be97dac9cc934321"
-    },
-    {
-      "id": "hoshi-06",
-      "url": "https://raw.githubusercontent.com/camsia/photoframe/main/fuukei/hoshi-06.jpg",
-      "type": "photo",
-      "sha256": "c0b87195d261013bf196cf2083e523ddaaad0547928d210bd742efad08262168"
-    },
-    {
       "id": "murasaki-05",
       "url": "https://raw.githubusercontent.com/camsia/photoframe/main/fuukei/murasaki-05.jpg",
       "type": "photo",
@@ -56,47 +44,17 @@
       "sha256": "e203fdffd55d6349b17d6f1eb1491df227021c61e270cad27fee2a7b3d5aa3ea"
     },
     {
-      "id": "murasaki-07",
-      "url": "https://raw.githubusercontent.com/camsia/photoframe/main/fuukei/murasaki-07.jpg",
-      "type": "photo",
-      "sha256": "13447f4d6f4f7837a2b5564e44ff5607ea4b59fc0cb2b0a74c6167704e4e2d92"
-    },
-    {
       "id": "murasaki-08",
       "url": "https://raw.githubusercontent.com/camsia/photoframe/main/fuukei/murasaki-08.jpg",
       "type": "photo",
       "sha256": "fb591ed1e857926df0c94c42e8b059360013ca48888087384ad53bcda2c1a85a"
     },
     {
-      "id": "hoshi-08",
-      "url": "https://raw.githubusercontent.com/camsia/photoframe/main/fuukei/hoshi-08.jpg",
-      "type": "photo",
-      "sha256": "e4edd781b47d7335b1b93feebbf8622fa6c0d53c587a9f75a2c65ecb403c9469"
-    },
-    {
       "id": "murasaki-09",
       "url": "https://raw.githubusercontent.com/camsia/photoframe/main/fuukei/murasaki-09.jpg",
       "type": "photo",
       "sha256": "1ceb4299191ecfe17260018555d76461ee5564945ce565469ad7d1bda83f66cc"
-    },
-    {
-      "id": "murasaki-10",
-      "url": "https://raw.githubusercontent.com/camsia/photoframe/main/fuukei/murasaki-10.jpg",
-      "type": "photo",
-      "sha256": "2c4ca64ba2d2f29697863fd9166926dbd7b0047cc3d17e9b9c6878ea3c1b3a3d"
-    },
-    {
-      "id": "murasaki-11",
-      "url": "https://raw.githubusercontent.com/camsia/photoframe/main/fuukei/murasaki-11.jpg",
-      "type": "photo",
-      "sha256": "a4eb08a6917db5e154e989ee0825404a436bbdbb364becf9ff5488f17a16da86"
-    },
-    {
-      "id": "murasaki-12",
-      "url": "https://raw.githubusercontent.com/camsia/photoframe/main/fuukei/murasaki-12.jpg",
-      "type": "photo",
-      "sha256": "84112a078ad31984d989982f9a39a6b5efe9eb5332f42921cafed3f9399852f9"
     }
   ],
-  "enc": "a8quCQT2xY8wTkcVvuzht8VyWKNQ70rwzK0T3ABbLuOtwyFsZVvlEcMKNJblq7nr0PVyi/UXRZ74hAcKK6HwlNKnejZGOPyPL/4T80fGcUlPBVIo5niuKK37PACX1cT2jenqHFx8axqSbKY58fFtUKm6XUFF4OHqUXJY0cMfDtQ4Hz5zpATsVYVdrqUwecwBsfjq1fVg7LAtDIXYsNbu6B4TfEEUb6V9tWjw00crWjiOQA8BmYZPGBjvdL3BOYWDC9ruqKYd+BZR5a/pUxibw5lsHMPg5sb8OkCWgnwIar5eaKkmIuvzpxgetBPeTazXAyajfNOTH4MwNX+zUqQdT1Q0xuTRTsEIYjyam9Vk9qqHBZ41fsMC5lzr"
+  "enc": "ZNFgHvClUZk0Esf2gRUXqYYvZVaUMWbgmQJMohloYIqkTW6iIxPYa0JXP3mrUBZNYc8jrXSTciStsaWQCbNBxH/nf1tJAw4Wc81Up2cvDrS4x7Zw4DLoeE2fNaNeuJ7GHxTSnAYBMsSxK8ywuHh+gGu7689xdzgtFbMladB+13GgsQR8D9SYdltn/wJlayMaJO6bKxRAh2jPnXZDBbL9WUExRYO+gucYd4W9mTp1gx6LzpW2YW1CV0ghcN5FFSZB8fCG96hm9w3MYOkVsLexgZ/0J+dpRseLV4qQmYrsAxXZNbo7NXyq5KvjSt1CdQAtBeV1ZF1J/uZnUAbUiAgd3RDOJg3zsp/ykgAGPHL6POpLo7M2as2ZHE4/"
 }
