@@ -1,21 +1,25 @@
 {
-  "rev": 3,
+  "rev": 4,
   "app": {
-    "versionCode": 4,
-    "versionName": "0.2.1",
-    "url": "https://raw.githubusercontent.com/camsia/photoframe/main/PhotoFrame-0.2.1.apk",
-    "sha256": "36096c462eb9ebaa64dc80f2932e198cf280e502f9597bfb12175ff9f2d70be6"
+    "versionCode": 5,
+    "versionName": "0.3.0",
+    "url": "https://raw.githubusercontent.com/camsia/photoframe/main/PhotoFrame-0.3.0.apk",
+    "sha256": "1a51dc5c7f8725b9791b98293c118f46a30faea17542de5c30868f79f19ec4cd"
   },
   "settings": {
     "seconds": 12,
-    "syncSeconds": 600
+    "syncSeconds": 600,
+    "todayEvery": 10,
+    "night": "22-6"
   },
   "items": [
     {
       "id": "newyear-2027",
       "url": "https://raw.githubusercontent.com/camsia/photoframe/main/newyear-2027.jpg",
       "type": "photo",
-      "sha256": "6bbb913564afeb2bdbb963bf5acc27caf4e22c80119a36d8b17239b0c3736977"
+      "sha256": "6bbb913564afeb2bdbb963bf5acc27caf4e22c80119a36d8b17239b0c3736977",
+      "filler": true
     }
-  ]
+  ],
+  "enc": "nwd1TsmnqQ7R1H9fcs5HEfaqnxr5hdGKSCvR8zA6wA9diJ9sFEMidUXptBcvIWuAsgUlHpEIbmbkUUs3Pl379S6iTCLssZ/0937RpXBLnVe/iNWSpeX9ZCA5AQ7qgwzXhB+r62CyiyLC3dxrI8elCNqipG11K65nOy5s4LkQacf7n4uTjwX64oalLQE2x+38Jnj50uCdhg/GSk986qRA46kPg1HHdSPBlaIEZ8+j1NQuYeEexdj5VjrJ28bc3XkWIsCFLEmausQ+ZFucXwIwn+QaxFgjllFXg48//PzjD96NhyTxxq2xoFJ59F2DFeQtjJmwg1WFlLj6JHxYKkS+tc7gSqDvJ2vuNZXWU+XNIhybpOxfiwhSUmNZ"
 }
