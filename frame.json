@@ -1,6 +1,21 @@
 {
-  "rev": 2,
-  "app": { "versionCode": 4, "versionName": "0.2.1", "url": "https://raw.githubusercontent.com/camsia/photoframe/main/PhotoFrame-0.2.1.apk", "sha256": "36096c462eb9ebaa64dc80f2932e198cf280e502f9597bfb12175ff9f2d70be6" },
-  "settings": { "seconds": 12, "syncSeconds": 600 },
-  "items": []
+  "rev": 3,
+  "app": {
+    "versionCode": 4,
+    "versionName": "0.2.1",
+    "url": "https://raw.githubusercontent.com/camsia/photoframe/main/PhotoFrame-0.2.1.apk",
+    "sha256": "36096c462eb9ebaa64dc80f2932e198cf280e502f9597bfb12175ff9f2d70be6"
+  },
+  "settings": {
+    "seconds": 12,
+    "syncSeconds": 600
+  },
+  "items": [
+    {
+      "id": "newyear-2027",
+      "url": "https://raw.githubusercontent.com/camsia/photoframe/main/newyear-2027.jpg",
+      "type": "photo",
+      "sha256": "6bbb913564afeb2bdbb963bf5acc27caf4e22c80119a36d8b17239b0c3736977"
+    }
+  ]
 }
