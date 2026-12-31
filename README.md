@@ -6,25 +6,17 @@
 
 ウィキメディア・コモンズの、CC0 か公有（Public domain）の写真だけを使っています。大きさを1920×1080に整えました。
 
-- yuyake-01.jpg　Child cast net in Laguna de Raya.jpg（CC0）
-- yuyake-02.jpg　Ned Point Light Sunset 1.jpg（CC0）
-- yuyake-03.jpg　Sunset from Dresser Hill, Charlton MA 2026-05-10.jpg（CC0）
-- yuyake-04.jpg　Sunset over a sea in Flø (Unsplash).jpg（CC0）
-- yuyake-05.jpg　Sunset Cox's Bazar Sea Beach 255645.jpg（CC0）
-- yuyake-06.jpg　Sunset by the Sea, Vlore.jpg（CC0）
-- yuyake-07.jpg　Orange clouds over mountains (Unsplash).jpg（CC0）
-- yuyake-08.jpg　Snowy mountains at dusk (Unsplash).jpg（CC0）
-- yuyake-09.jpg　Beautiful mountain reflection (Unsplash).jpg（CC0）
-- yuyake-10.jpg　Matterhorn sunset 2016 (Unsplash).jpg（CC0）
-- yuyake-11.jpg　Mountain sunset in Santiago. (Unsplash).jpg（CC0）
-- yuyake-12.jpg　Open Water During Sunset (Unsplash).jpg（CC0）
-- yuyake-13.jpg　Sunset in the mountains (Unsplash).jpg（CC0）
-- yuyake-14.jpg　Peloponnese sunset over mountains and water (Unsplash).jpg（CC0）
-- hoshi-01.jpg　Milky Way Galaxy of Joshua Tree (18202055872).jpg（Public domain）
-- hoshi-02.jpg　Skull Rock and the Milky Way shot 2 (34902821654).jpg（Public domain）
-- hoshi-03.jpg　Milky Way over dunes in Great Sand Dunes National Park, Colorado, United States.jpg（Public domain）
-- hoshi-04.jpg　Milky Way rising over the Cascade-Siskiyou National Monument (51043068533).jpg（Public domain）
-- hoshi-05.jpg　Lost in space (Unsplash).jpg（CC0）
+- murasaki-01.jpg　Purple and pink cloudy sky (Unsplash).jpg（CC0）
+- murasaki-02.jpg　Cuxhaven Beautiful Sunrise (Unsplash).jpg（CC0）
+- murasaki-03.jpg　Albada a Badalona (51716607924).jpg（CC0）
+- murasaki-04.jpg　Purple shoreline sunset. (Unsplash).jpg（CC0）
+- murasaki-05.jpg　Sunset in Saskatchewan - Canada13.jpg（CC0）
+- murasaki-06.jpg　Albada a Badalona (52391388624).jpg（CC0）
+- murasaki-07.jpg　Albada al Pont del Petroli, Badalona (51759773213).jpg（CC0）
+- murasaki-08.jpg　Sunrise Karl E Mundt National Wildlife Refuge South Dakota (53052826534).jpg（Public domain）
+- murasaki-09.jpg　Albada a Badalona (52065669212).jpg（CC0）
+- murasaki-10.jpg　Molinomgue104.jpg（Public domain）
+- murasaki-11.jpg　US Navy 071024-N-5491S-001 Coronado ferry commuters watch the sun rise over the Coronado Bay Bridge with smoke from the Harris fire looming overhead.jpg（Public domain）
+- murasaki-12.jpg　Pink and purple skyline (Unsplash).jpg（CC0）
 - hoshi-06.jpg　Sublime purple night sky (Unsplash).jpg（CC0）
-- hoshi-07.jpg　Milky Way Lake Mountains (Unsplash).jpg（CC0）
 - hoshi-08.jpg　Shooting Star Rye (Unsplash).jpg（CC0）
