@@ -1,5 +1,5 @@
 {
-  "rev": 4,
+  "rev": 5,
   "app": {
     "versionCode": 5,
     "versionName": "0.3.0",
@@ -14,12 +14,137 @@
   },
   "items": [
     {
-      "id": "newyear-2027",
-      "url": "https://raw.githubusercontent.com/camsia/photoframe/main/newyear-2027.jpg",
+      "id": "yuyake-01",
+      "url": "https://raw.githubusercontent.com/camsia/photoframe/main/fuukei/yuyake-01.jpg",
       "type": "photo",
-      "sha256": "6bbb913564afeb2bdbb963bf5acc27caf4e22c80119a36d8b17239b0c3736977",
-      "filler": true
+      "sha256": "c148afeeb585d6f193d4fa866a86e0a0c77f4227add34052225a2323ce96b0ae"
+    },
+    {
+      "id": "yuyake-02",
+      "url": "https://raw.githubusercontent.com/camsia/photoframe/main/fuukei/yuyake-02.jpg",
+      "type": "photo",
+      "sha256": "31f81c574b2d8745a29b8291ac5943420079473f18226dd21ec67a8302697194"
+    },
+    {
+      "id": "hoshi-01",
+      "url": "https://raw.githubusercontent.com/camsia/photoframe/main/fuukei/hoshi-01.jpg",
+      "type": "photo",
+      "sha256": "ac630707bc1a41211a6c4f18c79ff3ad4bd3091a31f702333433f513d2138cf4"
+    },
+    {
+      "id": "yuyake-03",
+      "url": "https://raw.githubusercontent.com/camsia/photoframe/main/fuukei/yuyake-03.jpg",
+      "type": "photo",
+      "sha256": "894272edbf7d5b26d641625dd0f2132f6093034a4807a4903b60635f50f02291"
+    },
+    {
+      "id": "yuyake-04",
+      "url": "https://raw.githubusercontent.com/camsia/photoframe/main/fuukei/yuyake-04.jpg",
+      "type": "photo",
+      "sha256": "8095a73904cf4cda601aee6f73d8ead638e42893ac3f7c9673e7838cc8c697cf"
+    },
+    {
+      "id": "hoshi-02",
+      "url": "https://raw.githubusercontent.com/camsia/photoframe/main/fuukei/hoshi-02.jpg",
+      "type": "photo",
+      "sha256": "1ab4b86706bc2011a9b2e5923a216d322648969bb309d667ea3225e3e5708954"
+    },
+    {
+      "id": "yuyake-05",
+      "url": "https://raw.githubusercontent.com/camsia/photoframe/main/fuukei/yuyake-05.jpg",
+      "type": "photo",
+      "sha256": "0ffd498267ba82a9018439c005b5d5df591d58c0575b46cea7d3335dcad5629b"
+    },
+    {
+      "id": "yuyake-06",
+      "url": "https://raw.githubusercontent.com/camsia/photoframe/main/fuukei/yuyake-06.jpg",
+      "type": "photo",
+      "sha256": "eaad8b824cc5a038b7852c1da51ec7e3b8d8b725991228f4d034b9cadd300883"
+    },
+    {
+      "id": "hoshi-03",
+      "url": "https://raw.githubusercontent.com/camsia/photoframe/main/fuukei/hoshi-03.jpg",
+      "type": "photo",
+      "sha256": "332dd6843dbbfd2fc6abe1990ffcf6b05b69a098d7deebd6eef921344a84ef36"
+    },
+    {
+      "id": "yuyake-07",
+      "url": "https://raw.githubusercontent.com/camsia/photoframe/main/fuukei/yuyake-07.jpg",
+      "type": "photo",
+      "sha256": "4f048c091609c22d4361e6fd220dd66f462b31702318fff17f3523e2d3981721"
+    },
+    {
+      "id": "yuyake-08",
+      "url": "https://raw.githubusercontent.com/camsia/photoframe/main/fuukei/yuyake-08.jpg",
+      "type": "photo",
+      "sha256": "08c5e2c15dc3e2dc471b55e961c67491322142d464b96f431249006621f22fc0"
+    },
+    {
+      "id": "hoshi-04",
+      "url": "https://raw.githubusercontent.com/camsia/photoframe/main/fuukei/hoshi-04.jpg",
+      "type": "photo",
+      "sha256": "c28216daca25841bb571a0e802657b2952a206033f2d78dce6c3de094c5c087d"
+    },
+    {
+      "id": "yuyake-09",
+      "url": "https://raw.githubusercontent.com/camsia/photoframe/main/fuukei/yuyake-09.jpg",
+      "type": "photo",
+      "sha256": "f276ad500dce9c0b2d6198135b4be445340aa2a2af392bc9e087aed8b51f5f65"
+    },
+    {
+      "id": "yuyake-10",
+      "url": "https://raw.githubusercontent.com/camsia/photoframe/main/fuukei/yuyake-10.jpg",
+      "type": "photo",
+      "sha256": "79c2e3fcd29b49217a7237ec69f15815bf077e56f04a1a7ede30b1dd3784ee85"
+    },
+    {
+      "id": "hoshi-05",
+      "url": "https://raw.githubusercontent.com/camsia/photoframe/main/fuukei/hoshi-05.jpg",
+      "type": "photo",
+      "sha256": "2ea61ad83f260a64f98d16648a92af8dc40ee529233119963888a54f747fc1d6"
+    },
+    {
+      "id": "yuyake-11",
+      "url": "https://raw.githubusercontent.com/camsia/photoframe/main/fuukei/yuyake-11.jpg",
+      "type": "photo",
+      "sha256": "7e77d47250f475d9360af1fea160c51334572f55195f58f169f985306b9f8699"
+    },
+    {
+      "id": "yuyake-12",
+      "url": "https://raw.githubusercontent.com/camsia/photoframe/main/fuukei/yuyake-12.jpg",
+      "type": "photo",
+      "sha256": "98d36cb7f7593fe15c4f97471f8ae452e846bd015bcbf4052001da22247b20c7"
+    },
+    {
+      "id": "hoshi-06",
+      "url": "https://raw.githubusercontent.com/camsia/photoframe/main/fuukei/hoshi-06.jpg",
+      "type": "photo",
+      "sha256": "c0b87195d261013bf196cf2083e523ddaaad0547928d210bd742efad08262168"
+    },
+    {
+      "id": "yuyake-13",
+      "url": "https://raw.githubusercontent.com/camsia/photoframe/main/fuukei/yuyake-13.jpg",
+      "type": "photo",
+      "sha256": "ca905cb333f2867d7016d73eba5c7751c2e685eeda1cdef859362cdf61def45e"
+    },
+    {
+      "id": "yuyake-14",
+      "url": "https://raw.githubusercontent.com/camsia/photoframe/main/fuukei/yuyake-14.jpg",
+      "type": "photo",
+      "sha256": "7505743afd7fcf0aff49242b82b5710b98888861e9ed5fea0f2f5579bfc3c2b7"
+    },
+    {
+      "id": "hoshi-07",
+      "url": "https://raw.githubusercontent.com/camsia/photoframe/main/fuukei/hoshi-07.jpg",
+      "type": "photo",
+      "sha256": "3b6a2bd556c0602a715f5852c2c902a0ba84253d814969debb1b857e92ca643b"
+    },
+    {
+      "id": "hoshi-08",
+      "url": "https://raw.githubusercontent.com/camsia/photoframe/main/fuukei/hoshi-08.jpg",
+      "type": "photo",
+      "sha256": "e4edd781b47d7335b1b93feebbf8622fa6c0d53c587a9f75a2c65ecb403c9469"
     }
   ],
-  "enc": "nwd1TsmnqQ7R1H9fcs5HEfaqnxr5hdGKSCvR8zA6wA9diJ9sFEMidUXptBcvIWuAsgUlHpEIbmbkUUs3Pl379S6iTCLssZ/0937RpXBLnVe/iNWSpeX9ZCA5AQ7qgwzXhB+r62CyiyLC3dxrI8elCNqipG11K65nOy5s4LkQacf7n4uTjwX64oalLQE2x+38Jnj50uCdhg/GSk986qRA46kPg1HHdSPBlaIEZ8+j1NQuYeEexdj5VjrJ28bc3XkWIsCFLEmausQ+ZFucXwIwn+QaxFgjllFXg48//PzjD96NhyTxxq2xoFJ59F2DFeQtjJmwg1WFlLj6JHxYKkS+tc7gSqDvJ2vuNZXWU+XNIhybpOxfiwhSUmNZ"
+  "enc": "lB1soLCmOrouZ99NDV9xhVxM5oEG4W8VxLqKqUAhWjuSZeHAmdxt/ssQ642dgF5HVIjq4lwScp3cL/SI8vwurV3aqrJFz7vSinUAjntYW6O+ElpnnzzjzZo0M4fU4jKHvWbfX4S4eHdzeVi9LJ6EeJCPi5Q4ZZ1wsOY77A/QP767L/Q4VE15AqB8ejec5/OrPYHNLnCqNficyGrisMMjEJotdJgNzqicOfJThMNVKd4cZHetl6+UBRpo4h5sdmqftOiiBkXBI/R2VFk6PnpAL7w//wXndt+1Wew4BZGsKUgjXNxyNxFb4HtgylbLbErv9JFmVGPHlUJVJt40MuvgH0MyOxFLq0JmHvmlby/+pcWL88xPJv4RtHDS"
 }
