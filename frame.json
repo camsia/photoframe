@@ -1,10 +1,10 @@
 {
-  "rev": 13,
+  "rev": 14,
   "app": {
-    "versionCode": 11,
-    "versionName": "0.3.5",
-    "url": "https://raw.githubusercontent.com/camsia/photoframe/main/PhotoFrame-0.3.5.apk",
-    "sha256": "1f1f29463fd7d5e5434d6e4b4afb2f949e1c575ade2e1f0c772be4d1f7468720"
+    "versionCode": 12,
+    "versionName": "0.3.6",
+    "url": "https://raw.githubusercontent.com/camsia/photoframe/main/PhotoFrame-0.3.6.apk",
+    "sha256": "5c6ea210181f0b1a536ce2a58b334dcefaa33b6bdc7d6405c1b6a04a09d2ff1a"
   },
   "settings": {
     "seconds": 12,
@@ -20,5 +20,5 @@
       "sha256": "96824ae30ae289165512cd4ca9eab11ce25b2ea94ccc3bec7b1181c64be3476f"
     }
   ],
-  "enc": "rPbCaCYsWjDi7XYnQZLS9kVAYi4uBsb7ydkwa2VvmWnzUqpOYcnAeXjml4qgM+C5c7sQsGZNkctkHVx5BOw1WYXJGIpnl7n1tJ/ImC10VAIvh1/g0rbhHTPYUk28lfjMFLPtc5o4Mr92DXdFGPQJaEO+oX8WH7GxXed9mCgkkkcOVK28QYSoivCHQxemKavUeswwVfCBhWJG9g+wh5M+wzTVOPO8EYwDhR2tCr27nvMQygMtfhmOCQfhnw+q9W9FnfArdUtcXO2IM/C1VVxW0NrYprsFxcMBPvVykjBn/VJrpuUPHpPmt9sj5Fxs7ZK7obFNmZMQVJcjOHfhN5YivnytiDCoofhSJ4QcX08r3ULqbjgCTeldIuUbXTnCp2O1jXbH1OuPMTNZ92ZRxPis2nck90elpTu2sW3HraJ+MXUF"
+  "enc": "jxdAAlgER0LRNdLviXy3yVrraM5thz/HPnCBNfo/GXjLRxWrEL3oXtf/Lysss7N0NqW28rID/pl8RCEtUhQCgnIVwD64fp5fTRbZIQ5aYsOuWLqw12xcrX/fWJET/waGYbmE2E8A11/EHmOzAC33+sgHpgsmXEjSJPU7ukRICjzE3cqjdSDBY3Sl+FJr542sIW8J+PH0jR8aqw/JzE1vooolhed8RkFeIg69Q+4wUTktzYtqij5e6TI/N9XDzQTGnQzDdjKT6zHcCbxFWYn+STc7ifSufjr8rLQZ14tPNHbJmjAIhEdltLZzvs8/GXx+u33DaOE8xC4dLHhRN+t7o/di7M14CnGCcptNYLr39Kv4NHBZ/kuGIg3VidKSE9VdRMxQtn4qzV8VB9gV3GnV2mOkXmzm8LQIiMnk9sVzm3Pc"
 }
